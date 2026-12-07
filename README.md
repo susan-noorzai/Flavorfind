@@ -13,10 +13,10 @@ Rather than switching between multiple restaurant discovery and planning platfor
 ##  Screenshots
 
 ### FlavorFind – Screenshot 1
-![FlavorFind Screenshot 1](screenshots/1)
+![FlavorFind Screenshot](screenshots/1)
 
 ### FlavorFind – Screenshot 2
-![FlavorFind Screenshot 2](screenshots/2)
+![FlavorFind Screenshot](screenshots/2)
 
 ---
 
